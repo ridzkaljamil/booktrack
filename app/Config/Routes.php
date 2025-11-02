@@ -36,6 +36,11 @@ $routes->get('/book', 'Home::book');
 $routes->get('register', 'Users\RegisterController::index');
 $routes->post('register', 'Users\RegisterController::registerAction');
 
+// Crypto Routes
+$routes->get('crypto', 'Crypto\\CryptoController::index');
+$routes->post('crypto/encrypt', 'Crypto\\CryptoController::encrypt');
+$routes->post('crypto/decrypt', 'Crypto\\CryptoController::decrypt');
+
 
 service('auth')->routes($routes);
 
