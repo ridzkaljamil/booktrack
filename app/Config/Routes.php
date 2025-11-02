@@ -66,6 +66,11 @@ $routes->group('admin', ['filter' => 'session'], static function (RouteCollectio
         $routes->post('', 'Users\RegisterController::registerAction');
     });
     $routes->resource('users', ['controller' => 'Users\UsersController', 'filter' => 'group:superadmin']);
+
+    // Crypto Routes
+    $routes->get('crypto', 'Tools\CryptoController::index');
+    $routes->post('crypto/encrypt', 'Tools\CryptoController::encrypt');
+    $routes->post('crypto/decrypt', 'Tools\CryptoController::decrypt');
 });
 
 /*

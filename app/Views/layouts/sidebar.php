@@ -48,6 +48,12 @@ $sidebarNavs =
       'link' => '/admin/racks',
       'icon' => 'ti ti-columns'
     ],
+    'Tools',
+    [
+      'name' => 'Enkripsi & Dekripsi',
+      'link' => '/admin/crypto',
+      'icon' => 'ti ti-lock'
+    ],
   ];
 
 if (auth()->user()->inGroup('superadmin') ?? false) {
